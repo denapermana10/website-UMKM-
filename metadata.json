@@ -1,0 +1,6 @@
+{
+  "name": "UMKM Store",
+  "description": "Website Toko Online UMKM Modern dengan Katalog Produk, Checkout Multi-Kurir, Simulator Pembayaran Midtrans/Xendit, dan Dashboard Admin Lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
